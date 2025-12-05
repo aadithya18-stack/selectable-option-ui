@@ -35,8 +35,10 @@ h1 {
 }
 
 .pumper {
+  display:flex;
+  justify-content: center;
   font-style: italic;
-  padding-left: 550px;
+  padding-left: 199px;
   color: #00000066;
 }
 
