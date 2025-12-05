@@ -1,0 +1,189 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <h1> YAY! It’s BOGO </h1>
+
+  <div class="continer">
+    <label class="plan-card">
+      <div class="input-container">
+        <input type="radio" id="plan_1unit" name="plan" data-price="10" onclick="toggleUnitSelectors(this)" data-target="unitSelectors_1" data-popular-tag-target="popular_tag_1"/>
+      </div>
+            <div id="popular_tag_1" class="plan-popular-tag hidden">MOST POPULAR</div>
+
+      <div class="plan-content">
+        <div class="plan-header">
+          <span class="plan-name">1 Unit</span>
+          <span class="badge badge-red">10% Off</span>
+          <span class="price">$10.00 USD</span>
+        </div>
+        <div class="plan-row">
+          <span class="plan-sub">Standard Price</span>
+          <div class="plan-price">
+            <span class="old-price">$24.00 USD</span>
+          </div>
+        </div>
+        <div id="unitSelectors_1" class="unit-selectors hidden">
+           <div class="unit-row">
+          <span class="unit-size unit-margin">Size</span>
+          <span class="unit-size unit-color-margin">Colour</span>
+        </div>
+            <div class="unit-row">
+            <span class="unit-label">#1</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Black</option>
+              <option>White</option>
+              <option>Blue</option>
+            </select>
+          </div>
+
+          <div class="unit-row">
+            <span class="unit-label">#2</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Colour</option>
+              <option>Black</option>
+              <option>White</option>
+            </select>
+          </div>
+      </div>
+      </div>
+    </label>
+
+  </div>
+  <div class="continer">
+    <label class="plan-card">
+      <div class="input-container">
+        <input type="radio" id="plan_2unit" name="plan" data-price="10" onclick="toggleUnitSelectors(this)" data-target="unitSelectors_2" data-popular-tag-target="popular_tag_2"/>
+      </div>
+      <div id="popular_tag_2" class="plan-popular-tag hidden">MOST POPULAR</div>
+      <div class="plan-content">
+        <div class="plan-header">
+          <span class="plan-name">2 Unit</span>
+          <span class="badge badge-red">20% Off</span>
+          <span class="price">$18.00 USD</span>
+        </div>
+        <div class="plan-row">
+          <span class="plan-sub"></span>
+          <div class="plan-price">
+            <span class="old-price price-margin">$24.00 USD</span>
+          </div>
+        </div>
+        <div id="unitSelectors_2"class="unit-selectors hidden">
+          <div class="unit-row">
+          <span class="unit-size unit-margin">Size</span>
+          <span class="unit-size unit-color-margin">Colour</span>
+        </div>
+          <div class="unit-row">
+            <span class="unit-label">#1</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Black</option>
+              <option>White</option>
+              <option>Blue</option>
+            </select>
+          </div>
+
+          <div class="unit-row">
+            <span class="unit-label">#2</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Colour</option>
+              <option>Black</option>
+              <option>White</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </label>
+
+    
+  </div>
+  <div class="continer">
+    <label class="plan-card">
+      <div class="input-container">
+        <input type="radio" id="plan_3unit" name="plan" data-price="10" onclick="toggleUnitSelectors(this)" data-target="unitSelectors_3" data-popular-tag-target="popular_tag_3" />
+      </div>
+            <div id="popular_tag_3" class="plan-popular-tag hidden">MOST POPULAR</div>
+
+      <div class="plan-content">
+        <div class="plan-header">
+          <span class="plan-name">3 Unit</span>
+          <span class="badge badge-red">30% Off</span>
+          <span class="price">$24.00 USD</span>
+        </div>
+        <div class="plan-row">
+          <div class="plan-price">
+            <span class="old-price price-margin">$24.00 USD</span>
+          </div>
+        </div>
+        <div id="unitSelectors_3" class="unit-selectors hidden">
+           <div class="unit-row">
+          <span class="unit-size unit-margin" >Size</span>
+          <span class="unit-size unit-color-margin">Colour</span>
+        </div>
+            <div class="unit-row">
+            <span class="unit-label">#1</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Black</option>
+              <option>White</option>
+              <option>Blue</option>
+            </select>
+          </div>
+
+          <div class="unit-row">
+            <span class="unit-label">#2</span>
+            <select class="unit-size">
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select class="unit-color">
+              <option>Colour</option>
+              <option>Black</option>
+              <option>White</option>
+            </select>
+          </div>
+      </div>
+      </div>
+    </label>
+
+  </div>
+  <div class="continer ">
+    <span class="content">Free Delivery</span>
+    <span>Total:$18.00 USD</span>
+</div>
+
+  <div class="continer">
+    <button class="addButton">+ Add to Cart</button>
+  </div class="continer">
+  <span class="pumper">
+    @ Powered by Pumper
+  </span>
+  <div>
+
+  </div>
+</html>
